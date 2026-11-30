@@ -1,5 +1,10 @@
 # Behy
 
+## 2026-11-30
+- `tabule_sledovac.py` — OK, 154 s — spracovaných PDF: 21 | druhy v archíve: iné 253, začatie konania 200, stavebné povolenie 45, kolaudácia 31, územné rozhodnutie 17, predĺženie 12, zmena stavby 2 | s bodom z parciel: 209 | spárované so zámerom: 58 (fáza zvýšená 2) | nová vrstva tabule-stavby: 24
+- `osm_staveniska.py` — preskočené (beží len v prvom týždni mesiaca)
+- `ocisti.py` — OK, 0 s — Zeleň a verejný priestor       18 | Iné                             3 | velkost zamery.geojson: 1409 kB
+- verzia mapy `?v=20261130w`
 ## 2026-11-23
 - `tabule_sledovac.py` — OK, 307 s — spracovaných PDF: 19 | druhy v archíve: iné 245, začatie konania 195, stavebné povolenie 41, kolaudácia 27, územné rozhodnutie 17, predĺženie 12, zmena stavby 2 | s bodom z parciel: 200 | spárované so zámerom: 55 (fáza zvýšená 0) | nová vrstva tabule-stavby: 21
 - `osm_staveniska.py` — preskočené (beží len v prvom týždni mesiaca)
