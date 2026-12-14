@@ -1,5 +1,10 @@
 # Behy
 
+## 2026-12-14
+- `tabule_sledovac.py` — OK, 129 s — spracovaných PDF: 22 | druhy v archíve: iné 268, začatie konania 221, stavebné povolenie 51, kolaudácia 34, územné rozhodnutie 19, predĺženie 13, zmena stavby 2 | s bodom z parciel: 237 | spárované so zámerom: 62 (fáza zvýšená 0) | nová vrstva tabule-stavby: 27
+- `osm_staveniska.py` — preskočené (beží len v prvom týždni mesiaca)
+- `ocisti.py` — OK, 0 s — Zeleň a verejný priestor       18 | Iné                             3 | velkost zamery.geojson: 1409 kB
+- verzia mapy `?v=20261214w`
 ## 2026-12-07
 - `tabule_sledovac.py` — OK, 295 s — spracovaných PDF: 26 | druhy v archíve: iné 263, začatie konania 211, stavebné povolenie 48, kolaudácia 31, územné rozhodnutie 19, predĺženie 12, zmena stavby 2 | s bodom z parciel: 224 | spárované so zámerom: 59 (fáza zvýšená 0) | nová vrstva tabule-stavby: 25
 - `osm_staveniska.py` — CHYBA 1, 125 s — overpass-api.de nevyšlo: <urlopen error [Errno 101] Network is unreachable> | overpass.kumi.systems nevyšlo: Expecting value: line 1 column 1 (char 0) | overpass.private.coffee nevyšlo: Expecting value: line 1 column 1 (char 0)
